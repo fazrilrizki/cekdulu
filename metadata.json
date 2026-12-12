@@ -1,0 +1,6 @@
+{
+  "name": "CekDulu",
+  "description": "AI agent pemeriksa pesan penipuan berbahasa Indonesia untuk membantu memeriksa SMS, WhatsApp, dan email yang mencurigakan secara cepat dan aman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
